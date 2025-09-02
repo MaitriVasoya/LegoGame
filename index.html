@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lego Block Runner - Game Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>ROLLING BALL RUNNER</h1>
+            <div class="score-board">
+                <div class="score">Score: <span id="score">0</span></div>
+                <div class="high-score">High Score: <span id="highScore">0</span></div>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        
+        <div class="game-controls">
+            <div class="instructions">
+                <p>Press <strong>SPACEBAR</strong> or <strong>CLICK</strong> to jump!</p>
+                <p><strong>🔄 DOUBLE JUMP:</strong> Press SPACEBAR twice within 1 second for higher jump!</p>
+                <p>Roll your ball to avoid obstacles and collect blocks!</p>
+                <p><strong>🎪 FLYING KITE:</strong> Touch the kite to fly over obstacles!</p>
+            </div>
+            <button id="startBtn" class="start-btn">START GAME</button>
+            <button id="restartBtn" class="restart-btn" style="display: none;">PLAY AGAIN</button>
+        </div>
+        
+        <div class="game-over" id="gameOver" style="display: none;">
+            <h2>GAME OVER!</h2>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <p>Press PLAY AGAIN to try again!</p>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
